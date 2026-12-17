@@ -1,0 +1,26 @@
+district_no,district,listings,median_rent_sqm,mean_rent_sqm,median_living_space,zensus_rent_sqm,asking_to_existing_ratio
+1,Altstadt-Lehel,179,27.5,29.31,91.0,15.71,1.75
+2,Ludwigsvorstadt-Isarvorstadt,240,25.89,27.38,71.69,15.13,1.71
+3,Maxvorstadt,255,25.56,27.16,75.0,15.9,1.61
+4,Schwabing-West,260,25.0,26.94,70.0,14.51,1.72
+5,Au-Haidhausen,217,25.25,26.04,74.0,13.85,1.82
+6,Sendling,58,23.4,23.35,68.0,12.39,1.89
+7,Sendling-Westpark,93,19.66,20.52,68.0,12.23,1.61
+8,Schwanthalerhöhe,44,23.33,23.66,64.88,11.89,1.96
+9,Neuhausen-Nymphenburg,300,23.41,24.44,71.65,12.57,1.86
+10,Moosach,86,20.0,20.49,72.65,12.24,1.63
+11,Milbertshofen-Am Hart,140,22.81,24.65,50.0,12.05,1.89
+12,Schwabing-Freimann,269,25.45,26.47,78.0,13.6,1.87
+13,Bogenhausen,425,21.73,23.33,79.0,13.71,1.58
+14,Berg am Laim,64,20.46,22.26,65.0,11.43,1.79
+15,Trudering-Riem,194,18.48,20.55,79.43,12.82,1.44
+16,Ramersdorf-Perlach,290,17.93,19.63,70.5,11.44,1.57
+17,Obergiesing-Fasangarten,106,20.71,21.62,71.0,12.06,1.72
+18,Untergiesing-Harlaching,145,21.54,22.25,87.61,13.24,1.63
+19,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,330,18.1,19.3,76.5,13.11,1.38
+20,Hadern,81,18.0,18.6,80.0,11.25,1.6
+21,Pasing-Obermenzing,240,19.0,20.43,77.58,12.68,1.5
+22,Aubing-Lochhausen-Langwied,116,17.62,17.82,75.35,11.51,1.53
+23,Allach-Untermenzing,67,17.78,18.49,75.0,12.89,1.38
+24,Feldmoching-Hasenbergl,69,18.17,19.62,74.0,11.02,1.65
+25,Laim,77,19.72,21.58,71.0,11.74,1.68

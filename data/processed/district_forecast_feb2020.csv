@@ -1,0 +1,26 @@
+district_no,district,listings,actual,naive,ridge,lgbm
+1,Altstadt-Lehel,61,28.0,26.71,27.15,25.71
+2,Ludwigsvorstadt-Isarvorstadt,57,27.29,25.88,26.24,26.64
+3,Maxvorstadt,82,27.46,25.2,25.45,25.33
+4,Schwabing-West,87,26.92,24.63,27.3,27.04
+5,Au-Haidhausen,65,27.66,24.35,24.77,25.14
+6,Sendling,18,24.77,20.48,20.54,21.81
+7,Sendling-Westpark,25,21.06,19.38,19.26,19.77
+8,Schwanthalerhöhe,12,23.16,23.36,23.2,23.68
+9,Neuhausen-Nymphenburg,97,24.6,22.35,24.21,23.61
+10,Moosach,27,19.31,20.02,18.29,18.37
+11,Milbertshofen-Am Hart,41,27.56,22.22,25.21,26.87
+12,Schwabing-Freimann,89,27.12,25.0,26.17,25.59
+13,Bogenhausen,134,24.71,20.85,22.57,22.95
+14,Berg am Laim,14,20.97,20.46,23.09,22.09
+15,Trudering-Riem,49,20.0,18.0,18.78,18.64
+16,Ramersdorf-Perlach,68,21.22,17.4,19.81,19.11
+17,Obergiesing-Fasangarten,29,21.0,20.18,20.64,20.42
+18,Untergiesing-Harlaching,53,22.82,20.84,21.48,20.56
+19,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,108,17.87,18.34,18.34,18.17
+20,Hadern,18,19.94,17.88,17.76,18.18
+21,Pasing-Obermenzing,80,19.74,18.85,18.95,18.96
+22,Aubing-Lochhausen-Langwied,47,17.68,17.53,18.55,17.51
+23,Allach-Untermenzing,16,16.89,18.01,17.92,17.94
+24,Feldmoching-Hasenbergl,21,19.42,17.69,19.19,18.66
+25,Laim,25,22.0,18.83,21.43,20.11

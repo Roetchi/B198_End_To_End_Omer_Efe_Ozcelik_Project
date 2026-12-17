@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE_%,R2
+District median (naive),5.736,8.054,22.365,0.02
+Ridge regression,3.834,5.28,16.171,0.579
+LightGBM,3.297,4.644,13.896,0.674

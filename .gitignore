@@ -1,0 +1,10 @@
+data/raw/*
+data/processed/munich_listings_raw.csv
+data/processed/munich_zensus2022_rent_grid.csv
+data/processed/predictions_feb2020.csv
+!data/raw/.gitkeep
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.venv/

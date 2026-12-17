@@ -1,0 +1,6 @@
+step,rows_before,rows_removed
+living space 10–400 m²,4383,2
+cold rent 100–20000 €,4381,2
+rent per m² 5–60 €,4379,34
+duplicate listings (same scoutId),4345,0
+neighbourhood not matched to a district,4345,0

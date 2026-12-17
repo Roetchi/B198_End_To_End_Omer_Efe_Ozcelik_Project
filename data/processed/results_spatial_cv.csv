@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE_%,R2
+City median (naive),5.711,7.777,24.251,-0.055
+Ridge regression (district features),3.638,4.985,15.977,0.566
+LightGBM (district features),3.235,4.569,13.938,0.636
